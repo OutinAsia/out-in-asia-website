@@ -62,7 +62,7 @@ const tripDetails: Record<
     ],
     notIncluded: ["International flights", "Travel insurance", "Personal expenses", "Some meals", "Optional activities"],
     groupSize: "8-12 travelers",
-    nextDates: ["1 December – 12 December 2026", "15 February – 27 February 2027"],
+    nextDates: ["15 February – 27 February 2027"],
   },
 
   "north-vietnam": {
