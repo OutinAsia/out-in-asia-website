@@ -16,7 +16,7 @@ const DESTINATIONS = [
     id: "north-vietnam",
     title: "North Vietnam",
     subtitle: "Mountains & Heritage",
-    image: "/trips/north-vietnam.png",
+    image: "/trips/north-vietnam.webp",
     price: { shared: "€4,700", single: "€5,500" },
     duration: "12 days",
   },
@@ -24,7 +24,7 @@ const DESTINATIONS = [
     id: "thailand",
     title: "Thailand",
     subtitle: "Land of Smiles",
-    image: "/trips/thailand.png",
+    image: "/trips/thailand.webp",
     price: { shared: "€5,600", single: "€6,700" },
     duration: "12 days",
   },
@@ -32,7 +32,7 @@ const DESTINATIONS = [
     id: "south-vietnam",
     title: "South Vietnam",
     subtitle: "Rivers & History",
-    image: "/trips/south-vietnam.png",
+    image: "/trips/south-vietnam.webp",
     price: { shared: "€5,100", single: "€5,800" },
     duration: "12 days",
   },
@@ -40,7 +40,7 @@ const DESTINATIONS = [
     id: "bali",
     title: "Bali",
     subtitle: "Island of Gods",
-    image: "/trips/bali.png",
+    image: "/trips/bali.webp",
     price: { shared: "€5,700", single: "€6,800" },
     duration: "13 days",
   },
@@ -60,7 +60,7 @@ const TESTIMONIALS = [
     author: "Marco V.",
     flag: "🇮🇹",
     trip: "Bali · April 2026",
-    photo: "/reviews/reviewer-1.png",
+    photo: "/reviews/reviewer-1.webp",
   },
   {
     quote:
@@ -68,7 +68,7 @@ const TESTIMONIALS = [
     author: "David C.",
     flag: "🇬🇧",
     trip: "North Vietnam · March 2026",
-    photo: "/reviews/reviewer-2.png",
+    photo: "/reviews/reviewer-2.webp",
   },
   {
     quote:
@@ -76,7 +76,7 @@ const TESTIMONIALS = [
     author: "Marcus R.",
     flag: "🇺🇸",
     trip: "South Vietnam · January 2026",
-    photo: "/reviews/reviewer-3.png",
+    photo: "/reviews/reviewer-3.webp",
   },
   {
     quote:
@@ -84,7 +84,7 @@ const TESTIMONIALS = [
     author: "Kenji N.",
     flag: "🇯🇵",
     trip: "Bali · May 2026",
-    photo: "/reviews/reviewer-4.png",
+    photo: "/reviews/reviewer-4.webp",
   },
 ]
 
@@ -100,7 +100,7 @@ function HeroSection() {
       {/* Desktop background — landscape, with parallax */}
       <motion.div style={{ y: bgY }} className="absolute inset-0 scale-[1.18] hidden md:block">
         <Image
-          src="/hero/hero-home-web.png"
+          src="/hero/hero-home-web.webp"
           alt="Out in Asia"
           fill
           className="object-cover"
@@ -112,7 +112,7 @@ function HeroSection() {
       {/* Mobile background — portrait 4:5, no parallax */}
       <div className="absolute inset-0 md:hidden">
         <Image
-          src="/hero/hero-home-mobile.png"
+          src="/hero/hero-home-mobile.webp"
           alt="Out in Asia"
           fill
           className="object-cover object-center"
@@ -396,7 +396,7 @@ function FoundersText({ mobile = false }: { mobile?: boolean }) {
       <div className={`${mobile ? "mb-10" : "mb-8"} flex items-center`}>
         <div className="flex items-center gap-3">
           <div className="relative w-12 h-12 rounded-full overflow-hidden flex-shrink-0">
-            <Image src="/founders/filippo.jpg" alt="Filippo Rossi" fill className="object-cover" style={{ objectPosition: "center" }} />
+            <Image src="/founders/filippo.webp" alt="Filippo Rossi" fill className="object-cover" style={{ objectPosition: "center" }} />
           </div>
           <div className="flex flex-col gap-0.5">
             <p className="font-serif text-sm font-bold leading-none" style={{ color: "#FAF6EF" }}>Filippo Rossi</p>
@@ -406,7 +406,7 @@ function FoundersText({ mobile = false }: { mobile?: boolean }) {
         <div className="w-px h-12 bg-white/20 mx-6 shrink-0" />
         <div className="flex items-center gap-3">
           <div className="relative w-12 h-12 rounded-full overflow-hidden flex-shrink-0">
-            <Image src="/founders/szilard-2.jpg" alt="Szilárd Daróczi" fill className="object-cover" style={{ objectPosition: "top" }} />
+            <Image src="/founders/szilard-2.webp" alt="Szilárd Daróczi" fill className="object-cover" style={{ objectPosition: "top" }} />
           </div>
           <div className="flex flex-col gap-0.5">
             <p className="font-serif text-sm font-bold leading-none" style={{ color: "#FAF6EF" }}>Szilárd Daróczi</p>
@@ -436,7 +436,7 @@ function FoundersSection() {
       <div className="md:hidden">
         <div className="relative h-72 overflow-hidden">
           <Image
-            src="/guides/founders-home.png"
+            src="/guides/founders-home.webp"
             alt="Filippo and Szilard"
             fill
             className="object-cover object-center"
@@ -452,7 +452,7 @@ function FoundersSection() {
       <div className="hidden md:flex relative overflow-hidden items-center" style={{ minHeight: "540px" }}>
         <div className="absolute top-0 right-0 bottom-0 w-[50%]" style={{ overflow: "hidden" }}>
           <Image
-            src="/guides/founders-home.png"
+            src="/guides/founders-home.webp"
             alt="Filippo and Szilard"
             fill
             className="object-cover object-center"
@@ -586,11 +586,11 @@ function CTASection() {
     <section className="relative pt-20 pb-16 md:py-24 lg:py-28 overflow-hidden min-h-[500px] md:min-h-0">
       {/* Desktop image */}
       <div className="absolute inset-0 hidden md:block">
-        <Image src="/ready-to-explore/explore-web.png" alt="" fill className="object-cover object-[center_80%]" />
+        <Image src="/ready-to-explore/explore-web.webp" alt="" fill className="object-cover object-[center_80%]" />
       </div>
       {/* Mobile image — object-top anchors the sky at the top of the section */}
       <div className="absolute inset-0 md:hidden">
-        <Image src="/ready-to-explore/explore-mobile.png" alt="" fill className="object-cover object-[center_25%]" />
+        <Image src="/ready-to-explore/explore-mobile.webp" alt="" fill className="object-cover object-[center_25%]" />
       </div>
       {/* Desktop overlay */}
       <div className="absolute inset-0 hidden md:block" style={{ background: "linear-gradient(to left, rgba(14,31,56,0.90) 0%, rgba(14,31,56,0.70) 30%, rgba(14,31,56,0.25) 60%, transparent 85%)" }} />

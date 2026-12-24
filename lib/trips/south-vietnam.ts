@@ -1,8 +1,8 @@
 import type { TripContent } from "./types"
 
 export const southVietnam: TripContent = {
-  coverWeb: "/south-vietnam/southvietnam_cover_web.png",
-  coverMobile: "/south-vietnam/southvietnam_cover_mobile.png",
+  coverWeb: "/south-vietnam/southvietnam_cover_web.webp",
+  coverMobile: "/south-vietnam/southvietnam_cover_mobile.webp",
   heroSubtitle: "Vibrant city life, Mekong traditions, tropical beaches and rainforest adventures",
 
   stopsCities: "Ho Chi Minh City · Mekong Delta · Ho Tram · Cát Tiên",
@@ -18,10 +18,10 @@ export const southVietnam: TripContent = {
       mapSvg: "/south-vietnam/maps/southvietnammap_01.svg",
       highlights: [],
       gallery: [
-        { src: "/south-vietnam/gallery/hcmc/HCMC-01.png", caption: "Enjoy a sunset boat trip on the Saigon River" },
-        { src: "/south-vietnam/gallery/hcmc/HCMC-02.png", caption: "Discover HCMC by motorbike on a food and city tour" },
-        { src: "/south-vietnam/gallery/hcmc/HCMC-03.png", caption: "Experience a night out in HCMC's gay bars" },
-        { src: "/south-vietnam/gallery/hcmc/HCMC-04.png", caption: "Learn Vietnam's signature dishes in a cooking class" },
+        { src: "/south-vietnam/gallery/hcmc/HCMC-01.webp", caption: "Enjoy a sunset boat trip on the Saigon River" },
+        { src: "/south-vietnam/gallery/hcmc/HCMC-02.webp", caption: "Discover HCMC by motorbike on a food and city tour" },
+        { src: "/south-vietnam/gallery/hcmc/HCMC-03.webp", caption: "Experience a night out in HCMC's gay bars" },
+        { src: "/south-vietnam/gallery/hcmc/HCMC-04.webp", caption: "Learn Vietnam's signature dishes in a cooking class" },
       ],
     },
     {
@@ -32,10 +32,10 @@ export const southVietnam: TripContent = {
       mapSvg: "/south-vietnam/maps/southvietnammap_02.svg",
       highlights: [],
       gallery: [
-        { src: "/south-vietnam/gallery/mekong/MEKONG-01.png", caption: "Take a boat trip to Cái Răng Floating Market" },
-        { src: "/south-vietnam/gallery/mekong/MEKONG-02.png", caption: "Explore the beautiful Trà Sư Bird Sanctuary" },
-        { src: "/south-vietnam/gallery/mekong/MEKONG-03.png", caption: "Visit a traditional rice noodle workshop" },
-        { src: "/south-vietnam/gallery/mekong/MEKONG-04.png", caption: "Travel by motorboat through floating villages" },
+        { src: "/south-vietnam/gallery/mekong/MEKONG-01.webp", caption: "Take a boat trip to Cái Răng Floating Market" },
+        { src: "/south-vietnam/gallery/mekong/MEKONG-02.webp", caption: "Explore the beautiful Trà Sư Bird Sanctuary" },
+        { src: "/south-vietnam/gallery/mekong/MEKONG-03.webp", caption: "Visit a traditional rice noodle workshop" },
+        { src: "/south-vietnam/gallery/mekong/MEKONG-04.webp", caption: "Travel by motorboat through floating villages" },
       ],
     },
     {
@@ -46,10 +46,10 @@ export const southVietnam: TripContent = {
       mapSvg: "/south-vietnam/maps/southvietnammap_03.svg",
       highlights: [],
       gallery: [
-        { src: "/south-vietnam/gallery/hotram/HOTRAM-01.png", caption: "Enjoy the facilities of a 5-star beach resort" },
-        { src: "/south-vietnam/gallery/hotram/HOTRAM-02.png", caption: "Take a sunset boat trip on the Ray River" },
-        { src: "/south-vietnam/gallery/hotram/HOTRAM-03.png", caption: "Enjoy a quad biking experience through the forest" },
-        { src: "/south-vietnam/gallery/hotram/HOTRAM-04.png", caption: "Relax on the quiet beach of Ho Tram" },
+        { src: "/south-vietnam/gallery/hotram/HOTRAM-01.webp", caption: "Enjoy the facilities of a 5-star beach resort" },
+        { src: "/south-vietnam/gallery/hotram/HOTRAM-02.webp", caption: "Take a sunset boat trip on the Ray River" },
+        { src: "/south-vietnam/gallery/hotram/HOTRAM-03.webp", caption: "Enjoy a quad biking experience through the forest" },
+        { src: "/south-vietnam/gallery/hotram/HOTRAM-04.webp", caption: "Relax on the quiet beach of Ho Tram" },
       ],
     },
     {
@@ -60,10 +60,10 @@ export const southVietnam: TripContent = {
       mapSvg: "/south-vietnam/maps/southvietnammap_04.svg",
       highlights: [],
       gallery: [
-        { src: "/south-vietnam/gallery/cattien/CATTIEN-01.png", caption: "Explore peaceful rivers and untouched jungle landscapes" },
-        { src: "/south-vietnam/gallery/cattien/CATTIEN-02.png", caption: "Spot wildlife in the heart of the tropical forest" },
-        { src: "/south-vietnam/gallery/cattien/CATTIEN-03.png", caption: "Swim in a hidden jungle river surrounded by nature" },
-        { src: "/south-vietnam/gallery/cattien/CATTIEN-04.png", caption: "Walk among ancient giant trees in Cat Tien National Park" },
+        { src: "/south-vietnam/gallery/cattien/CATTIEN-01.webp", caption: "Explore peaceful rivers and untouched jungle landscapes" },
+        { src: "/south-vietnam/gallery/cattien/CATTIEN-02.webp", caption: "Spot wildlife in the heart of the tropical forest" },
+        { src: "/south-vietnam/gallery/cattien/CATTIEN-03.webp", caption: "Swim in a hidden jungle river surrounded by nature" },
+        { src: "/south-vietnam/gallery/cattien/CATTIEN-04.webp", caption: "Walk among ancient giant trees in Cat Tien National Park" },
       ],
     },
     {
@@ -75,31 +75,31 @@ export const southVietnam: TripContent = {
       mapSvg: "/south-vietnam/maps/southvietnammap_05.svg",
       highlights: [],
       gallery: [
-        { src: "/south-vietnam/gallery/hcmc-return/HCMC-21.png", caption: "Farewell dinner hosted by Out in Asia" },
-        { src: "/south-vietnam/gallery/hcmc-return/HCMC-22.png", caption: "Enjoy free time to relax before departure" },
-        { src: "/south-vietnam/gallery/hcmc-return/HCMC-23.png", caption: "One last night to enjoy HCMC's gay nightlife" },
-        { src: "/south-vietnam/gallery/hcmc-return/HCMC-24.png", caption: "Free time for final shopping in HCMC" },
+        { src: "/south-vietnam/gallery/hcmc-return/HCMC-21.webp", caption: "Farewell dinner hosted by Out in Asia" },
+        { src: "/south-vietnam/gallery/hcmc-return/HCMC-22.webp", caption: "Enjoy free time to relax before departure" },
+        { src: "/south-vietnam/gallery/hcmc-return/HCMC-23.webp", caption: "One last night to enjoy HCMC's gay nightlife" },
+        { src: "/south-vietnam/gallery/hcmc-return/HCMC-24.webp", caption: "Free time for final shopping in HCMC" },
       ],
     },
   ],
 
   comfortCards: [
     {
-      image: "/south-vietnam/comfort/SVIETNAMCOMFORT-01.jpg",
+      image: "/south-vietnam/comfort/SVIETNAMCOMFORT-01.webp",
       location: "Ho Chi Minh City",
       title: "5-Star Hotel",
       tag: "4 nights · Breakfast included",
       description: "Elegant 5-star hotel in the heart of the city, including spa, swimming pool and fitness center",
     },
     {
-      image: "/south-vietnam/comfort/SVIETNAMCOMFORT-02.jpg",
+      image: "/south-vietnam/comfort/SVIETNAMCOMFORT-02.webp",
       location: "Ho Tram",
       title: "5-Star Beach Resort",
       tag: "5 nights · Breakfast included",
       description: "Premium beach resort including 2 swimming pools, 2 restaurants, fitness center and spa",
     },
     {
-      image: "/south-vietnam/comfort/SVIETNAMCOMFORT-03.png",
+      image: "/south-vietnam/comfort/SVIETNAMCOMFORT-03.webp",
       location: "",
       title: "Private Minivan",
       tag: "Private transfers",

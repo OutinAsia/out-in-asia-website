@@ -22,7 +22,7 @@ export default function BaliActivitiesPage() {
         <main className="overflow-x-hidden">
 
           <PageHero
-            image="/bali-activities/cover-web.png"
+            image="/bali-activities/cover-web.webp"
             eyebrow="BALI ACTIVITIES"
             title="Private Days"
             titleLine2="in"

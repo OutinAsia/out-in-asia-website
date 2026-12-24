@@ -18,7 +18,7 @@ const tripTypes = [
   {
     eyebrow: "TAILORED FOR YOUR CIRCLE",
     title: "Private Group Trips",
-    image: "/private-trips/card-private-groups.png",
+    image: "/private-trips/card-private-groups.webp",
     alt: "Group of travellers in Southeast Asia",
     descriptionDesktop:
       "Travel privately with your own group of friends, family or mixed guests, including women. We create elegant, seamless journeys shaped around your shared interests, combining beautiful stays, meaningful experiences and carefully planned moments. The result is a private escape that feels personal, refined and effortlessly enjoyable from beginning to end.",
@@ -28,7 +28,7 @@ const tripTypes = [
   {
     eyebrow: "UNFORGETTABLE MOMENTS FOR TWO",
     title: "Romantic Escapes",
-    image: "/private-trips/card-honeymoon.png",
+    image: "/private-trips/card-honeymoon.webp",
     alt: "Romantic escape in Southeast Asia",
     descriptionDesktop:
       "For couples celebrating a honeymoon, an anniversary or simply a special moment together, we design romantic journeys with style, care and attention to every detail. From refined stays and scenic settings to intimate moments and unforgettable shared experiences, each itinerary is thoughtfully crafted to feel effortless, beautiful and completely personal.",
@@ -38,7 +38,7 @@ const tripTypes = [
   {
     eyebrow: "RIDE INTO THE WILD",
     title: "Motorbike Adventures",
-    image: "/private-trips/card-motorbike.png",
+    image: "/private-trips/card-motorbike.webp",
     alt: "Motorbike adventure in Southeast Asia",
     descriptionDesktop:
       "Created for real nature lovers, our motorbike trips are designed for those who seek authentic, remote places and a deeper connection with the destination. We craft immersive adventures shaped around the route and scenery, while keeping comfort at the heart of the journey, with selected stays and an assisted driver option for guests who prefer not to ride.",
@@ -55,7 +55,7 @@ export default function PrivateTripsPage() {
         <main className="overflow-x-hidden">
 
           <PageHero
-            image="/private-trips/cover-web.png"
+            image="/private-trips/cover-web.webp"
             mobileObjectPosition="70% center"
             eyebrow="PRIVATE TRIPS"
             title="You Dream"
@@ -148,7 +148,7 @@ export default function PrivateTripsPage() {
 
                 <div className="relative h-56 md:h-96 rounded-2xl overflow-hidden">
                   <Image
-                    src="/private-trips/bottom-image.png"
+                    src="/private-trips/bottom-image.webp"
                     alt="Bespoke private trip in Southeast Asia"
                     fill
                     className="object-cover"

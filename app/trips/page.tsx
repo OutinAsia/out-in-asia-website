@@ -43,8 +43,8 @@ export default function TripsPage() {
 
           {/* A — PageHero template (LOT 3). B — title inside hero. */}
           <PageHero
-            image="/group-trips/grouptrips-cover-web.png"
-            imageMobile="/group-trips/grouptrips-cover-mobile.png"
+            image="/group-trips/grouptrips-cover-web.webp"
+            imageMobile="/group-trips/grouptrips-cover-mobile.webp"
             eyebrow="GROUP TRIPS"
             title="Shared Journeys"
             titleLine2="Real"

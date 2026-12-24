@@ -1,8 +1,8 @@
 import type { TripContent } from "./types"
 
 export const bali: TripContent = {
-  coverWeb: "/bali/bali_cover_web.png",
-  coverMobile: "/bali/bali_cover_mobile.png",
+  coverWeb: "/bali/bali_cover_web.webp",
+  coverMobile: "/bali/bali_cover_mobile.webp",
   heroSubtitle: "Sacred temples, lush rice terraces, tropical beaches and timeless island traditions",
 
   stopsCities: "Seminyak · Uluwatu · Ubud · Batur · Jatiluwih",
@@ -18,10 +18,10 @@ export const bali: TripContent = {
       mapSvg: "/bali/maps/balimap_01.svg",
       highlights: [],
       gallery: [
-        { src: "/bali/gallery/seminyak/SEMINYAK-01.png", caption: "Enjoy sunset drinks at one of Bali's most iconic beach clubs" },
-        { src: "/bali/gallery/seminyak/SEMINYAK-02.png", caption: "Welcoming Balinese dinner hosted by Out in Asia" },
-        { src: "/bali/gallery/seminyak/SEMINYAK-03.png", caption: "Experience a drag queen show and Bali's gay nightlife" },
-        { src: "/bali/gallery/seminyak/SEMINYAK-04.png", caption: "Enjoy a massage experience at a premium men's spa" },
+        { src: "/bali/gallery/seminyak/SEMINYAK-01.webp", caption: "Enjoy sunset drinks at one of Bali's most iconic beach clubs" },
+        { src: "/bali/gallery/seminyak/SEMINYAK-02.webp", caption: "Welcoming Balinese dinner hosted by Out in Asia" },
+        { src: "/bali/gallery/seminyak/SEMINYAK-03.webp", caption: "Experience a drag queen show and Bali's gay nightlife" },
+        { src: "/bali/gallery/seminyak/SEMINYAK-04.webp", caption: "Enjoy a massage experience at a premium men's spa" },
       ],
     },
     {
@@ -32,10 +32,10 @@ export const bali: TripContent = {
       mapSvg: "/bali/maps/balimap_02.svg",
       highlights: [],
       gallery: [
-        { src: "/bali/gallery/uluwatu/ULUWATU-01.png", caption: "Visit Garuda Wisnu Kencana Cultural Park" },
-        { src: "/bali/gallery/uluwatu/ULUWATU-02.png", caption: "Explore the spectacular clifftop Uluwatu Temple" },
-        { src: "/bali/gallery/uluwatu/ULUWATU-03.png", caption: "Relax at Melasti Beach" },
-        { src: "/bali/gallery/uluwatu/ULUWATU-04.png", caption: "Enjoy a sunset seafood dinner in Jimbaran" },
+        { src: "/bali/gallery/uluwatu/ULUWATU-01.webp", caption: "Visit Garuda Wisnu Kencana Cultural Park" },
+        { src: "/bali/gallery/uluwatu/ULUWATU-02.webp", caption: "Explore the spectacular clifftop Uluwatu Temple" },
+        { src: "/bali/gallery/uluwatu/ULUWATU-03.webp", caption: "Relax at Melasti Beach" },
+        { src: "/bali/gallery/uluwatu/ULUWATU-04.webp", caption: "Enjoy a sunset seafood dinner in Jimbaran" },
       ],
     },
     {
@@ -46,10 +46,10 @@ export const bali: TripContent = {
       mapSvg: "/bali/maps/balimap_03.svg",
       highlights: [],
       gallery: [
-        { src: "/bali/gallery/ubud/UBUD-01.png", caption: "Take part in a traditional Balinese water purification ceremony" },
-        { src: "/bali/gallery/ubud/UBUD-02.png", caption: "Visit Sangeh Monkey Forest" },
-        { src: "/bali/gallery/ubud/UBUD-03.png", caption: "Visit Tibumana Waterfall" },
-        { src: "/bali/gallery/ubud/UBUD-04.png", caption: "Join a Balinese cooking class experience" },
+        { src: "/bali/gallery/ubud/UBUD-01.webp", caption: "Take part in a traditional Balinese water purification ceremony" },
+        { src: "/bali/gallery/ubud/UBUD-02.webp", caption: "Visit Sangeh Monkey Forest" },
+        { src: "/bali/gallery/ubud/UBUD-03.webp", caption: "Visit Tibumana Waterfall" },
+        { src: "/bali/gallery/ubud/UBUD-04.webp", caption: "Join a Balinese cooking class experience" },
       ],
     },
     {
@@ -60,10 +60,10 @@ export const bali: TripContent = {
       mapSvg: "/bali/maps/balimap_04.svg",
       highlights: [],
       gallery: [
-        { src: "/bali/gallery/batur/BATUR-01.png", caption: "Sunrise trek to the top of Mount Batur (approx. 1.5h)" },
-        { src: "/bali/gallery/batur/BATUR-02.png", caption: "Or enjoy the sunrise by jeep halfway up the volcano" },
-        { src: "/bali/gallery/batur/BATUR-03.png", caption: "Enjoy panoramic views over Bali's volcanic landscapes" },
-        { src: "/bali/gallery/batur/BATUR-04.png", caption: "Stop for a traditional coffee and tea tasting experience" },
+        { src: "/bali/gallery/batur/BATUR-01.webp", caption: "Sunrise trek to the top of Mount Batur (approx. 1.5h)" },
+        { src: "/bali/gallery/batur/BATUR-02.webp", caption: "Or enjoy the sunrise by jeep halfway up the volcano" },
+        { src: "/bali/gallery/batur/BATUR-03.webp", caption: "Enjoy panoramic views over Bali's volcanic landscapes" },
+        { src: "/bali/gallery/batur/BATUR-04.webp", caption: "Stop for a traditional coffee and tea tasting experience" },
       ],
     },
     {
@@ -74,10 +74,10 @@ export const bali: TripContent = {
       mapSvg: "/bali/maps/balimap_05.svg",
       highlights: [],
       gallery: [
-        { src: "/bali/gallery/jatiluwih/JATILUWIH-01.png", caption: "Explore Jatiluwih's UNESCO rice terraces by electric bike" },
-        { src: "/bali/gallery/jatiluwih/JATILUWIH-02.png", caption: "Explore the sacred Ulun Danu Bratan Temple" },
-        { src: "/bali/gallery/jatiluwih/JATILUWIH-03.png", caption: "Visit the hidden Yeh Hoo Waterfall" },
-        { src: "/bali/gallery/jatiluwih/JATILUWIH-04.png", caption: "Enjoy lunch in a traditional local warung" },
+        { src: "/bali/gallery/jatiluwih/JATILUWIH-01.webp", caption: "Explore Jatiluwih's UNESCO rice terraces by electric bike" },
+        { src: "/bali/gallery/jatiluwih/JATILUWIH-02.webp", caption: "Explore the sacred Ulun Danu Bratan Temple" },
+        { src: "/bali/gallery/jatiluwih/JATILUWIH-03.webp", caption: "Visit the hidden Yeh Hoo Waterfall" },
+        { src: "/bali/gallery/jatiluwih/JATILUWIH-04.webp", caption: "Enjoy lunch in a traditional local warung" },
       ],
     },
     {
@@ -89,31 +89,31 @@ export const bali: TripContent = {
       mapSvg: "/bali/maps/balimap_06.svg",
       highlights: [],
       gallery: [
-        { src: "/bali/gallery/seminyak-return/SEMINYAK-21.png", caption: "Free time to relax on the beach before departure" },
-        { src: "/bali/gallery/seminyak-return/SEMINYAK-22.png", caption: "Farewell dinner hosted by Out in Asia" },
-        { src: "/bali/gallery/seminyak-return/SEMINYAK-23.png", caption: "One last night to enjoy Seminyak nightlife" },
-        { src: "/bali/gallery/seminyak-return/SEMINYAK-24.png", caption: "Free time for final shopping in Seminyak" },
+        { src: "/bali/gallery/seminyak-return/SEMINYAK-21.webp", caption: "Free time to relax on the beach before departure" },
+        { src: "/bali/gallery/seminyak-return/SEMINYAK-22.webp", caption: "Farewell dinner hosted by Out in Asia" },
+        { src: "/bali/gallery/seminyak-return/SEMINYAK-23.webp", caption: "One last night to enjoy Seminyak nightlife" },
+        { src: "/bali/gallery/seminyak-return/SEMINYAK-24.webp", caption: "Free time for final shopping in Seminyak" },
       ],
     },
   ],
 
   comfortCards: [
     {
-      image: "/bali/comfort/BALICOMFORT-01.png",
+      image: "/bali/comfort/BALICOMFORT-01.webp",
       location: "Seminyak",
       title: "5-Star Beachfront Hotel",
       tag: "5 nights · Breakfast included",
       description: "Modern beachfront hotel within walking distance of Seminyak's gay nightlife",
     },
     {
-      image: "/bali/comfort/BALICOMFORT-02.jpg",
+      image: "/bali/comfort/BALICOMFORT-02.webp",
       location: "Ubud",
       title: "5-Star Tropical Resort",
       tag: "7 nights · Breakfast included",
       description: "Premium hotel surrounded by nature in the heart of Ubud",
     },
     {
-      image: "/bali/comfort/BALICOMFORT-03.png",
+      image: "/bali/comfort/BALICOMFORT-03.webp",
       location: "",
       title: "Private Minivan",
       tag: "Private transfers",

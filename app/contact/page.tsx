@@ -113,8 +113,8 @@ export default function ContactPage() {
       <Header />
       <main className="overflow-x-hidden">
         <PageHero
-          image="/get-in-touch/getintouch-cover-web.png"
-          imageMobile="/get-in-touch/getintouch-cover-mobile.png"
+          image="/get-in-touch/getintouch-cover-web.webp"
+          imageMobile="/get-in-touch/getintouch-cover-mobile.webp"
           eyebrow="GET IN TOUCH"
           title="Your Next"
           titleAccent="Journey"

@@ -19,7 +19,7 @@ export default function ConsultationPage() {
         <main className="overflow-x-hidden">
 
           <PageHero
-            image="/private-trips/hero.png"
+            image="/private-trips/hero.webp"
             eyebrow="SERVICES"
             title="Travel"
             titleLine2="Consultation"

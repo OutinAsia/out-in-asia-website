@@ -1,8 +1,8 @@
 import type { TripContent } from "./types"
 
 export const northVietnam: TripContent = {
-  coverWeb: "/north-vietnam/northvietnam-cover-web.png",
-  coverMobile: "/north-vietnam/northvietnam-cover-mobile.png",
+  coverWeb: "/north-vietnam/northvietnam-cover-web.webp",
+  coverMobile: "/north-vietnam/northvietnam-cover-mobile.webp",
   heroSubtitle: "Rice terraces, mountain villages, limestone bays and immersive local experiences",
 
   stopsCities: "Hanoi · Sapa · Tam Coc · Ha Long",
@@ -25,10 +25,10 @@ export const northVietnam: TripContent = {
         "Full city discovery on Day 2",
       ],
       gallery: [
-        { src: "/north-vietnam/gallery/hanoi/hanoi-01.png", caption: "Visit Ngoc Son Temple, on a small island in Hoan Kiem Lake" },
-        { src: "/north-vietnam/gallery/hanoi/hanoi-02.png", caption: "Guided street food tour in Hanoi Old Quarter" },
-        { src: "/north-vietnam/gallery/hanoi/hanoi-03.png", caption: "Hanoi's iconic egg coffee, creamy, sweet and unique" },
-        { src: "/north-vietnam/gallery/hanoi/hanoi-04.png", caption: "Drinks at one of Hanoi's vibrant gay bars" },
+        { src: "/north-vietnam/gallery/hanoi/hanoi-01.webp", caption: "Visit Ngoc Son Temple, on a small island in Hoan Kiem Lake" },
+        { src: "/north-vietnam/gallery/hanoi/hanoi-02.webp", caption: "Guided street food tour in Hanoi Old Quarter" },
+        { src: "/north-vietnam/gallery/hanoi/hanoi-03.webp", caption: "Hanoi's iconic egg coffee, creamy, sweet and unique" },
+        { src: "/north-vietnam/gallery/hanoi/hanoi-04.webp", caption: "Drinks at one of Hanoi's vibrant gay bars" },
       ],
     },
     {
@@ -46,10 +46,10 @@ export const northVietnam: TripContent = {
         "Traditional Sapa Hot Pot dinner",
       ],
       gallery: [
-        { src: "/north-vietnam/gallery/sapa/sapa-01.png", caption: "Trek through bamboo forests, rice terraces, villages and valleys" },
-        { src: "/north-vietnam/gallery/sapa/sapa-02.png", caption: "Meet local communities and observe traditional crafts" },
-        { src: "/north-vietnam/gallery/sapa/sapa-03.png", caption: "Cable Car Fansipan experience to Vietnam's highest mountain" },
-        { src: "/north-vietnam/gallery/sapa/sapa-04.png", caption: "Traditional Sapa Hot Pot" },
+        { src: "/north-vietnam/gallery/sapa/sapa-01.webp", caption: "Trek through bamboo forests, rice terraces, villages and valleys" },
+        { src: "/north-vietnam/gallery/sapa/sapa-02.webp", caption: "Meet local communities and observe traditional crafts" },
+        { src: "/north-vietnam/gallery/sapa/sapa-03.webp", caption: "Cable Car Fansipan experience to Vietnam's highest mountain" },
+        { src: "/north-vietnam/gallery/sapa/sapa-04.webp", caption: "Traditional Sapa Hot Pot" },
       ],
     },
     {
@@ -67,10 +67,10 @@ export const northVietnam: TripContent = {
         "Boutique eco-resort with pool",
       ],
       gallery: [
-        { src: "/north-vietnam/gallery/tamcoc/tamcoc-01.png", caption: "Early morning climb to Dragon Mountain" },
-        { src: "/north-vietnam/gallery/tamcoc/tamcoc-02.png", caption: "Boat trip through rivers, cliffs and caves" },
-        { src: "/north-vietnam/gallery/tamcoc/tamcoc-03.png", caption: "Hidden cycling tour through the countryside of Tam Coc" },
-        { src: "/north-vietnam/gallery/tamcoc/tamcoc-04.png", caption: "Bich Dong Pagoda" },
+        { src: "/north-vietnam/gallery/tamcoc/tamcoc-01.webp", caption: "Early morning climb to Dragon Mountain" },
+        { src: "/north-vietnam/gallery/tamcoc/tamcoc-02.webp", caption: "Boat trip through rivers, cliffs and caves" },
+        { src: "/north-vietnam/gallery/tamcoc/tamcoc-03.webp", caption: "Hidden cycling tour through the countryside of Tam Coc" },
+        { src: "/north-vietnam/gallery/tamcoc/tamcoc-04.webp", caption: "Bich Dong Pagoda" },
       ],
     },
     {
@@ -88,10 +88,10 @@ export const northVietnam: TripContent = {
         "Private balcony cabin on luxury yacht",
       ],
       gallery: [
-        { src: "/north-vietnam/gallery/halong/halongbay-01.png", caption: "3-Day, 2-night full-board luxury yacht experience" },
-        { src: "/north-vietnam/gallery/halong/halongbay-02.png", caption: "Cat Ba Island beach" },
-        { src: "/north-vietnam/gallery/halong/halongbay-03.png", caption: "Spring roll making cooking class on the yacht" },
-        { src: "/north-vietnam/gallery/halong/halongbay-04.png", caption: "Visit a majestic cave filled with shimmering stalactites" },
+        { src: "/north-vietnam/gallery/halong/halongbay-01.webp", caption: "3-Day, 2-night full-board luxury yacht experience" },
+        { src: "/north-vietnam/gallery/halong/halongbay-02.webp", caption: "Cat Ba Island beach" },
+        { src: "/north-vietnam/gallery/halong/halongbay-03.webp", caption: "Spring roll making cooking class on the yacht" },
+        { src: "/north-vietnam/gallery/halong/halongbay-04.webp", caption: "Visit a majestic cave filled with shimmering stalactites" },
       ],
     },
     {
@@ -109,45 +109,45 @@ export const northVietnam: TripContent = {
         "Private airport transfer",
       ],
       gallery: [
-        { src: "/north-vietnam/gallery/hanoi/hanoi-21.png", caption: "Iconic Train Street visit" },
-        { src: "/north-vietnam/gallery/hanoi/hanoi-22.png", caption: "Final stroll and last shopping" },
-        { src: "/north-vietnam/gallery/hanoi/hanoi-23.png", caption: "Curated farewell dinner" },
-        { src: "/north-vietnam/gallery/hanoi/hanoi-24.png", caption: "Last gay night out in Vietnam's vibrant capital" },
+        { src: "/north-vietnam/gallery/hanoi/hanoi-21.webp", caption: "Iconic Train Street visit" },
+        { src: "/north-vietnam/gallery/hanoi/hanoi-22.webp", caption: "Final stroll and last shopping" },
+        { src: "/north-vietnam/gallery/hanoi/hanoi-23.webp", caption: "Curated farewell dinner" },
+        { src: "/north-vietnam/gallery/hanoi/hanoi-24.webp", caption: "Last gay night out in Vietnam's vibrant capital" },
       ],
     },
   ],
 
   comfortCards: [
     {
-      image: "/north-vietnam/accommodation/A.Hanoi.jpg",
+      image: "/north-vietnam/accommodation/A.Hanoi.webp",
       location: "Hanoi",
       title: "Premium 4-Star Hotel",
       tag: "3 nights · Breakfast included",
       description: "Elegantly located hotel in central Hanoi, with breakfast included.",
     },
     {
-      image: "/north-vietnam/accommodation/A.Sapa.jpg",
+      image: "/north-vietnam/accommodation/A.Sapa.webp",
       location: "Sapa",
       title: "5-Star Mountain Resort",
       tag: "3 nights · Breakfast included",
       description: "Cloud-wrapped luxury in Sapa, a perfect retreat after a day of trekking in the terraces.",
     },
     {
-      image: "/north-vietnam/accommodation/A.TamCoc.jpg",
+      image: "/north-vietnam/accommodation/A.TamCoc.webp",
       location: "Tam Coc",
       title: "Premium 4-Star Hotel",
       tag: "3 nights · Breakfast included",
       description: "Boutique eco-resort with a pool, nestled in Ninh Binh's stunning karst landscape.",
     },
     {
-      image: "/accommodation/halong-1.jpg",
+      image: "/accommodation/halong-1.webp",
       location: "Ha Long Bay",
       title: "Luxury Yacht Cruise",
       tag: "2 nights · Full board",
       description: "Private balcony cabins on a 5-star yacht. Full board, sunset cocktails on deck.",
     },
     {
-      image: "/north-vietnam/accommodation/A.Minivan.jpg",
+      image: "/north-vietnam/accommodation/A.Minivan.webp",
       location: "Northern Vietnam",
       title: "Premium Minivan",
       tag: "Private transfers",

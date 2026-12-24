@@ -22,8 +22,8 @@ export default function AboutPage() {
       <PageTransition>
         <main className="overflow-x-hidden">
           <PageHero
-            image="/meet-us/meetus-cover.png"
-            imageMobile="/meet-us/meetus_cover_mobile.png"
+            image="/meet-us/meetus-cover.webp"
+            imageMobile="/meet-us/meetus_cover_mobile.webp"
             eyebrow="OUR STORY"
             title="Two Guides"
             titleLine2="One"
@@ -167,7 +167,7 @@ export default function AboutPage() {
                 </div>
                 <div className="relative h-56 md:h-96 w-full rounded-2xl overflow-hidden">
                   <Image
-                    src="/meet-us/meetus-bottom.png"
+                    src="/meet-us/meetus-bottom.webp"
                     alt="Filippo and Szilard"
                     fill
                     className="object-cover object-top"

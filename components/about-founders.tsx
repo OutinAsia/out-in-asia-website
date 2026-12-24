@@ -9,7 +9,7 @@ const founders = [
     name: "Filippo Rossi",
     handle: "@fillorossi.91",
     instagram: "https://www.instagram.com/fillorossi.91/",
-    photo: "/founders/filippo.jpg",
+    photo: "/founders/filippo.webp",
     objectPosition: "center center",
     bio: [
       "I'm Filippo, an Italian architect, and in 2021 I left my office life in London to embrace a more independent and adventurous lifestyle, working remotely while travelling across Asia.",
@@ -22,7 +22,7 @@ const founders = [
     name: "Szilárd Daróczi",
     handle: "@szilard_utakon",
     instagram: "https://www.instagram.com/szilard_utakon/",
-    photo: "/founders/szilard-hat.jpg",
+    photo: "/founders/szilard-hat.webp",
     objectPosition: "center top",
     bio: [
       "I'm Szilárd, and travel has shaped the path of my life. What began as a career in journalism gradually became a passion for creating memorable journeys and helping others discover extraordinary destinations.",

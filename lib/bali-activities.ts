@@ -38,7 +38,7 @@ export const baliActivities: BaliActivity[] = [
     titleLine2: "Day",
     titleLine2Accent: "Trip",
     listingTitle: "North Ubud Day Trip",
-    heroImage: "/bali-activities/activity-1/A1-04.png",
+    heroImage: "/bali-activities/activity-1/A1-04.webp",
     subtitle: "Waterfalls, Sacred temples, Coffee testing and Rice terraces",
     description:
       "Begin with a visit to one of Bali's most beautiful waterfalls, reached through a scenic drive across the island's lush countryside. Continue to Pura Gunung Kawi Sebatu, a peaceful and authentic Balinese temple surrounded by tropical gardens and sacred springs. Afterwards, enjoy a guided tasting of locally grown coffee and tea. End the experience at the iconic Tegalalang rice terraces, where you can swing above the palms, take spectacular photos and enjoy lunch overlooking the breathtaking landscape.",
@@ -60,10 +60,10 @@ export const baliActivities: BaliActivity[] = [
       "Comfortable light clothes, swimming suit (swimming possible at Tibumana Waterfall, towels provided).",
     fitnessLevel: "Medium — some steps/walking involved to reach some attractions.",
     images: [
-      { src: "/bali-activities/activity-1/A1-01.png", alt: "Tibumana Waterfall" },
-      { src: "/bali-activities/activity-1/A1-02.jpeg", alt: "Pura Gunung Kawi Sebatu" },
-      { src: "/bali-activities/activity-1/A1-03.png", alt: "Traditional coffee and tea testing experience" },
-      { src: "/bali-activities/activity-1/A1-04.png", alt: "Tegalalang Rice Terraces" },
+      { src: "/bali-activities/activity-1/A1-01.webp", alt: "Tibumana Waterfall" },
+      { src: "/bali-activities/activity-1/A1-02.webp", alt: "Pura Gunung Kawi Sebatu" },
+      { src: "/bali-activities/activity-1/A1-03.webp", alt: "Traditional coffee and tea testing experience" },
+      { src: "/bali-activities/activity-1/A1-04.webp", alt: "Tegalalang Rice Terraces" },
     ],
   },
   {
@@ -97,9 +97,9 @@ export const baliActivities: BaliActivity[] = [
     whatToBring: "Comfortable light clothes, swimming shorts and dry change of clothes.",
     fitnessLevel: "No physical effort required.",
     images: [
-      { src: "/bali-activities/activity-2/A2-01.png", alt: "Sacred purification with a Balinese healer" },
-      { src: "/bali-activities/activity-2/A2-02.png", alt: "Sacred purification with a Balinese healer" },
-      { src: "/bali-activities/activity-2/A2-03.png", alt: "Sacred purification with a Balinese healer" },
+      { src: "/bali-activities/activity-2/A2-01.webp", alt: "Sacred purification with a Balinese healer" },
+      { src: "/bali-activities/activity-2/A2-02.webp", alt: "Sacred purification with a Balinese healer" },
+      { src: "/bali-activities/activity-2/A2-03.webp", alt: "Sacred purification with a Balinese healer" },
     ],
   },
   {
@@ -133,10 +133,10 @@ export const baliActivities: BaliActivity[] = [
     whatToBring: "Comfortable light clothes, swimming shorts and dry change of clothes (towels provided).",
     fitnessLevel: "Easy — only short walks.",
     images: [
-      { src: "/bali-activities/activity-3/A3-01.jpg", alt: "Kelingking Beach" },
-      { src: "/bali-activities/activity-3/A3-02.jpg", alt: "Broken Beach" },
-      { src: "/bali-activities/activity-3/A3-03.png", alt: "Angel Billabong" },
-      { src: "/bali-activities/activity-3/A3-04.jpg", alt: "Crystal Bay" },
+      { src: "/bali-activities/activity-3/A3-01.webp", alt: "Kelingking Beach" },
+      { src: "/bali-activities/activity-3/A3-02.webp", alt: "Broken Beach" },
+      { src: "/bali-activities/activity-3/A3-03.webp", alt: "Angel Billabong" },
+      { src: "/bali-activities/activity-3/A3-04.webp", alt: "Crystal Bay" },
     ],
   },
   {
@@ -168,8 +168,8 @@ export const baliActivities: BaliActivity[] = [
     whatToBring: "Comfortable light clothes.",
     fitnessLevel: "Light — no physical effort required for this activity.",
     images: [
-      { src: "/bali-activities/activity-4/A4-01.png", alt: "Experience a day with the elephants" },
-      { src: "/bali-activities/activity-4/A4-02.png", alt: "Experience a day with the elephants" },
+      { src: "/bali-activities/activity-4/A4-01.webp", alt: "Experience a day with the elephants" },
+      { src: "/bali-activities/activity-4/A4-02.webp", alt: "Experience a day with the elephants" },
     ],
   },
 ]

@@ -1,8 +1,8 @@
 import type { TripContent } from "./types"
 
 export const thailand: TripContent = {
-  coverWeb: "/thailand/thailand_cover_web.png",
-  coverMobile: "/thailand/thailand_cover_mobile.png",
+  coverWeb: "/thailand/thailand_cover_web.webp",
+  coverMobile: "/thailand/thailand_cover_mobile.webp",
 
   heroSubtitle: "Golden temples, emerald jungle lakes, limestone cliffs and dreamy island beaches",
   stopsCities: "Bangkok · Khao Sok · Ao Nang",
@@ -18,10 +18,10 @@ export const thailand: TripContent = {
       mapSvg: "/thailand/maps/thaimap_01.svg",
       highlights: [],
       gallery: [
-        { src: "/thailand/gallery/bangkok/BANGKOK-01.png", caption: "Private guided tour of Bangkok's golden temples" },
-        { src: "/thailand/gallery/bangkok/BANGKOK-02.png", caption: "Silom gay night out and drag queen show" },
-        { src: "/thailand/gallery/bangkok/BANGKOK-03.png", caption: "Day trip to an iconic Thai floating market" },
-        { src: "/thailand/gallery/bangkok/BANGKOK-04.png", caption: "Guided Michelin street food tour in Bangkok" },
+        { src: "/thailand/gallery/bangkok/BANGKOK-01.webp", caption: "Private guided tour of Bangkok's golden temples" },
+        { src: "/thailand/gallery/bangkok/BANGKOK-02.webp", caption: "Silom gay night out and drag queen show" },
+        { src: "/thailand/gallery/bangkok/BANGKOK-03.webp", caption: "Day trip to an iconic Thai floating market" },
+        { src: "/thailand/gallery/bangkok/BANGKOK-04.webp", caption: "Guided Michelin street food tour in Bangkok" },
       ],
     },
     {
@@ -32,10 +32,10 @@ export const thailand: TripContent = {
       mapSvg: "/thailand/maps/thaimap_02.svg",
       highlights: [],
       gallery: [
-        { src: "/thailand/gallery/khaosok/KHAOSOK-01.png", caption: "Scenic canoe safari through the national park" },
-        { src: "/thailand/gallery/khaosok/KHAOSOK-02.png", caption: "Ethical elephant experience in the jungle" },
-        { src: "/thailand/gallery/khaosok/KHAOSOK-03.png", caption: "Guided jungle trekking adventure" },
-        { src: "/thailand/gallery/khaosok/KHAOSOK-04.png", caption: "Floating lake camp experience" },
+        { src: "/thailand/gallery/khaosok/KHAOSOK-01.webp", caption: "Scenic canoe safari through the national park" },
+        { src: "/thailand/gallery/khaosok/KHAOSOK-02.webp", caption: "Ethical elephant experience in the jungle" },
+        { src: "/thailand/gallery/khaosok/KHAOSOK-03.webp", caption: "Guided jungle trekking adventure" },
+        { src: "/thailand/gallery/khaosok/KHAOSOK-04.webp", caption: "Floating lake camp experience" },
       ],
     },
     {
@@ -46,10 +46,10 @@ export const thailand: TripContent = {
       mapSvg: "/thailand/maps/thaimap_03.svg",
       highlights: [],
       gallery: [
-        { src: "/thailand/gallery/aonang/AONANG-01.png", caption: "Sunrise island hopping to Maya Bay and Phi Phi" },
-        { src: "/thailand/gallery/aonang/AONANG-02.png", caption: "Scenic day trip to Hong Island" },
-        { src: "/thailand/gallery/aonang/AONANG-03.png", caption: "Relaxing escape to Railay Beach" },
-        { src: "/thailand/gallery/aonang/AONANG-04.png", caption: "Snorkeling experiences throughout the journey" },
+        { src: "/thailand/gallery/aonang/AONANG-01.webp", caption: "Sunrise island hopping to Maya Bay and Phi Phi" },
+        { src: "/thailand/gallery/aonang/AONANG-02.webp", caption: "Scenic day trip to Hong Island" },
+        { src: "/thailand/gallery/aonang/AONANG-03.webp", caption: "Relaxing escape to Railay Beach" },
+        { src: "/thailand/gallery/aonang/AONANG-04.webp", caption: "Snorkeling experiences throughout the journey" },
       ],
     },
     {
@@ -61,38 +61,38 @@ export const thailand: TripContent = {
       mapSvg: "/thailand/maps/thaimap_04.svg",
       highlights: [],
       gallery: [
-        { src: "/thailand/gallery/bangkok-return/BANGKOK-21.png", caption: "Final farewell dinner in Bangkok" },
-        { src: "/thailand/gallery/bangkok-return/BANGKOK-22.png", caption: "Free time for shopping, rest and city vibes" },
-        { src: "/thailand/gallery/bangkok-return/BANGKOK-23.png", caption: "Final night together in Bangkok" },
-        { src: "/thailand/gallery/bangkok-return/BANGKOK-24.png", caption: "Free time to relax before departure" },
+        { src: "/thailand/gallery/bangkok-return/BANGKOK-21.webp", caption: "Final farewell dinner in Bangkok" },
+        { src: "/thailand/gallery/bangkok-return/BANGKOK-22.webp", caption: "Free time for shopping, rest and city vibes" },
+        { src: "/thailand/gallery/bangkok-return/BANGKOK-23.webp", caption: "Final night together in Bangkok" },
+        { src: "/thailand/gallery/bangkok-return/BANGKOK-24.webp", caption: "Free time to relax before departure" },
       ],
     },
   ],
 
   comfortCards: [
     {
-      image: "/thailand/comfort/THAICOMFORT-01.jpg",
+      image: "/thailand/comfort/THAICOMFORT-01.webp",
       location: "Bangkok",
       title: "Premium 5-Star Hotel",
       tag: "5 nights · Breakfast included",
       description: "Elegant and panoramic hotel located in the heart of the city's gay quarter",
     },
     {
-      image: "/thailand/comfort/THAICOMFORT-02.png",
+      image: "/thailand/comfort/THAICOMFORT-02.webp",
       location: "Khao Sok",
       title: "Selected Floating Bungalow",
       tag: "2 nights · Full board",
       description: "Premium accommodation on Cheow Lan Lake, inside Khao Sok National Park",
     },
     {
-      image: "/thailand/comfort/THAICOMFORT-03.png",
+      image: "/thailand/comfort/THAICOMFORT-03.webp",
       location: "Ao Nang",
       title: "4-Star Beach Resort",
       tag: "4 nights · Breakfast included",
       description: "Premium beach resort with swimming pools, fitness centre and massage salon",
     },
     {
-      image: "/thailand/comfort/THAICOMFORT-04.png",
+      image: "/thailand/comfort/THAICOMFORT-04.webp",
       location: "",
       title: "Private Minivan",
       tag: "Private transfers",
