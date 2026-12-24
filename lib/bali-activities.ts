@@ -146,7 +146,7 @@ export const baliActivities: BaliActivity[] = [
     location: "Ubud",
     departure: "around 8am",
     arrival: "around 2pm",
-    fee: "€160 / Person (Min.2 People) — €230 / Person if combined with rafting",
+    fee: "€195 / Person (Min.2 People) — €230 / Person if combined with rafting",
     inclusions: "Pick up and drop off at your hotel, guides during the activities, drinking water, entrance tickets, buffet lunch.",
     exclusions: "Personal expenses are not included in the price.",
     photoService: "Professional photo service including editing: 185€ (on request)",
