@@ -5,12 +5,14 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { PageTransition } from "@/components/page-transition";
 import { PageHero } from "@/components/page-hero";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata = {
-  title: "Private Trips | Out in Asia",
+export const metadata = pageMetadata({
+  title: "Private Gay Tours in Southeast Asia | Out in Asia",
   description:
     "Bespoke LGBTQ+ travel experiences in Southeast Asia, tailored entirely around you. Small group private tours, romantic escapes, and motorbike adventures.",
-};
+  path: "/private-trips",
+});
 
 const tripTypes = [
   {

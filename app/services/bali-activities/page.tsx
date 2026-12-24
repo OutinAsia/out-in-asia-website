@@ -4,13 +4,15 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { PageTransition } from "@/components/page-transition";
 import { PageHero } from "@/components/page-hero";
+import { pageMetadata } from "@/lib/seo";
 import { baliActivities, getActivityFullTitle } from "@/lib/bali-activities";
 
-export const metadata = {
-  title: "Bali Activities | Out in Asia",
+export const metadata = pageMetadata({
+  title: "Private Gay Day Tours in Bali | Out in Asia",
   description:
     "Curated private day experiences across Bali, blending nature, culture and spirit — book a waterfall trek, temple visit or a private purification ceremony.",
-};
+  path: "/services/bali-activities",
+});
 
 export default function BaliActivitiesPage() {
   return (

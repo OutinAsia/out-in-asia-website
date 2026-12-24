@@ -5,14 +5,16 @@ import { Footer } from "@/components/footer";
 import { TripCard } from "@/components/trip-card";
 import { PageTransition } from "@/components/page-transition";
 import { PageHero } from "@/components/page-hero";
+import { pageMetadata } from "@/lib/seo";
 import { siteConfig } from "@/lib/config";
 
 
-export const metadata = {
-  title: "Gay Group Tours in Asia | Out in Asia",
+export const metadata = pageMetadata({
+  title: "Gay Group Trips: Bali, Thailand & Vietnam | Out in Asia",
   description:
     "Join small-group gay tours across Southeast Asia with Out in Asia. Discover curated group trips in Bali, Thailand and Vietnam, led by expert local guides.",
-};
+  path: "/trips",
+});
 
 
 // D — What We Offer items (no trailing periods)

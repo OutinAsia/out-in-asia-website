@@ -2,7 +2,7 @@
 
 import Link from "next/link"
 import Image from "next/image"
-import { Instagram, Facebook, Mail, Compass, Users, MessageCircle } from "lucide-react"
+import { Instagram, Facebook, Mail, Compass, Users, MessageCircle, Map as MapIcon, Sun } from "lucide-react"
 import { motion } from "framer-motion"
 
 const destinations = [
@@ -14,6 +14,8 @@ const destinations = [
 
 const exploreLinks = [
   { name: "Group Trips",   href: "/trips",   Icon: Compass },
+  { name: "Private Trips", href: "/private-trips", Icon: MapIcon },
+  { name: "Bali Activities", href: "/services/bali-activities", Icon: Sun },
   { name: "Meet Us",       href: "/about",   Icon: Users },
   { name: "Get in Touch",  href: "/contact", Icon: MessageCircle },
 ]

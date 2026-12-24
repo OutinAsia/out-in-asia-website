@@ -48,6 +48,7 @@ export function PageHero({
   topContent,
 }: PageHeroProps) {
   const mobileImage = imageMobile ?? image
+  const imageAlt = [title, titleAccent, titleLine2, titleLine2Accent].filter(Boolean).join(" ")
 
   return (
     <section className={`relative w-full ${mobileHeightClass ?? "min-h-[60vh]"} md:h-auto md:aspect-[21/9] md:min-h-[500px] md:max-h-[680px] md:overflow-hidden`}>
@@ -56,7 +57,8 @@ export function PageHero({
       <div className="absolute inset-0 hidden md:block">
         <Image
           src={image}
-          alt=""
+          alt={imageAlt}
+          sizes="(min-width: 768px) 100vw, 1px"
           fill
           className="object-cover object-center"
           priority
@@ -67,7 +69,8 @@ export function PageHero({
       <div className="absolute inset-0 md:hidden">
         <Image
           src={mobileImage}
-          alt=""
+          alt={imageAlt}
+          sizes="(max-width: 767px) 100vw, 1px"
           fill
           className="object-cover"
           style={{ objectPosition: mobileObjectPosition ?? "center" }}

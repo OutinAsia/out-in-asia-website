@@ -6,12 +6,14 @@ import { Footer } from "@/components/footer";
 import { AboutFounders } from "@/components/about-founders";
 import { PageTransition } from "@/components/page-transition";
 import { PageHero } from "@/components/page-hero";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata = {
-  title: "About Us | Out in Asia",
+export const metadata = pageMetadata({
+  title: "Meet the Founders of Out in Asia | Gay Travel Experts",
   description:
     "Meet the founders of Out in Asia, Filippo Rossi and Szilárd Daróczi. Discover our story and passion for LGBTQ+ travel in Southeast Asia.",
-};
+  path: "/about",
+});
 
 export default function AboutPage() {
   return (

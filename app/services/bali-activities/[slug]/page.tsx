@@ -8,6 +8,8 @@ import { ActivityGallery } from "@/components/activity-gallery";
 import { ActivityPricingBlock } from "@/components/activity-pricing-block";
 import { BookingPolicySection } from "@/components/booking-policy-section";
 import { baliActivities, getBaliActivity, getActivityFullTitle } from "@/lib/bali-activities";
+import { JsonLd } from "@/components/json-ld";
+import { SITE_URL, breadcrumbJsonLd, pageMetadata } from "@/lib/seo";
 
 export async function generateStaticParams() {
   return baliActivities.map((activity) => ({ slug: activity.slug }));
@@ -17,7 +19,12 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const activity = getBaliActivity(slug);
   if (!activity) return { title: "Activity Not Found" };
-  return { title: `${getActivityFullTitle(activity)} | Out in Asia`, description: activity.subtitle };
+  return pageMetadata({
+    title: activity.seoTitle,
+    description: activity.seoDescription,
+    path: `/services/bali-activities/${slug}`,
+    image: `/og/${slug}.jpg`,
+  });
 }
 
 export default async function BaliActivityPage({ params }: { params: Promise<{ slug: string }> }) {
@@ -28,6 +35,30 @@ export default async function BaliActivityPage({ params }: { params: Promise<{ s
 
   return (
     <>
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "TouristTrip",
+          name: getActivityFullTitle(activity),
+          description: activity.seoDescription,
+          url: `${SITE_URL}/services/bali-activities/${slug}`,
+          image: `${SITE_URL}/og/${slug}.jpg`,
+          provider: { "@id": `${SITE_URL}/#organization` },
+          offers: {
+            "@type": "Offer",
+            price: activity.fee.match(/€(\d+)/)?.[1],
+            priceCurrency: "EUR",
+            url: `${SITE_URL}/services/bali-activities/${slug}`,
+          },
+        }}
+      />
+      <JsonLd
+        data={breadcrumbJsonLd([
+          { name: "Home", path: "" },
+          { name: "Bali Activities", path: "/services/bali-activities" },
+          { name: getActivityFullTitle(activity), path: `/services/bali-activities/${slug}` },
+        ])}
+      />
       <Header />
       <main className="overflow-x-hidden">
 

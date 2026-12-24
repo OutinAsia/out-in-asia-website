@@ -4,6 +4,8 @@ import { PageTransition } from "@/components/page-transition";
 import { PageHero } from "@/components/page-hero";
 
 export const metadata = {
+  // Placeholder page: keep it out of search results until the service launches
+  robots: { index: false, follow: true },
   title: "Consultation | Out in Asia",
   description:
     "One-on-one travel consultation with Filippo or Szilárd to design your perfect Southeast Asia journey.",

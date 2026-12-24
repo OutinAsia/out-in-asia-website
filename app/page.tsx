@@ -642,6 +642,7 @@ function CTASection() {
 export default function HomePage() {
   return (
     <main className="overflow-x-hidden">
+      <link rel="canonical" href="https://www.outinasia.com" />
       <Header />
       <HeroSection />
       <PremiumStatsSection />

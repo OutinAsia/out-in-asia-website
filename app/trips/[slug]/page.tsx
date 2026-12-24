@@ -11,6 +11,8 @@ import { TripPricingBlock } from "@/components/trip-pricing-block";
 import { TripComfortSection } from "@/components/trip-comfort-section";
 import { siteConfig } from "@/lib/config";
 import { getTripContent } from "@/lib/trips";
+import { JsonLd } from "@/components/json-ld";
+import { SITE_URL, breadcrumbJsonLd, pageMetadata } from "@/lib/seo";
 
 
 // ─── Helpers ─────────────────────────────────────────────────────────────────
@@ -157,36 +159,50 @@ export async function generateStaticParams() {
 }
 
 
-export async function generateMetadata({
-  params,
-}: {
-  params: Promise<{ slug: string }>;
-}) {
+const tripSeo: Record<string, { title: string; summary: string }> = {
+  bali: {
+    title: "Gay Group Tours in Bali | Out in Asia",
+    summary: "Seminyak, Uluwatu, Ubud, Mount Batur and the Jatiluwih rice terraces",
+  },
+  thailand: {
+    title: "Gay Group Tours in Thailand | Out in Asia",
+    summary: "Bangkok, a lake retreat in Khao Sok and the islands of Ao Nang",
+  },
+  "north-vietnam": {
+    title: "Gay Group Tours in North Vietnam | Out in Asia",
+    summary: "Hanoi, Sapa, Tam Coc and a Ha Long Bay yacht cruise",
+  },
+  "south-vietnam": {
+    title: "Gay Group Tours in South Vietnam | Out in Asia",
+    summary: "Ho Chi Minh City, the Mekong Delta, Ho Tram and Cát Tiên",
+  },
+};
+
+const tripCountry: Record<string, string> = {
+  bali: "Bali",
+  thailand: "Thailand",
+  "north-vietnam": "North Vietnam",
+  "south-vietnam": "South Vietnam",
+};
+
+function tripDescription(trip: (typeof siteConfig.trips)[number]): string {
+  const summary = tripSeo[trip.id]?.summary;
+  if (!summary) return trip.description;
+  const days = trip.duration.replace(/\s*days?/i, "-day");
+  return `${days} small-group gay tour of ${tripCountry[trip.id]}: ${summary}. From ${trip.price.shared}.`;
+}
+
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const trip = siteConfig.trips.find((t) => t.id === slug);
+  if (!trip) return { title: "Trip Not Found | Out in Asia" };
 
-  if (!trip) {
-    return { title: "Trip Not Found | Out in Asia" };
-  }
-
-  const seoTitles: Record<string, string> = {
-    bali: "Gay Group Tours in Bali | Out in Asia",
-    thailand: "Gay Group Tours in Thailand | Out in Asia",
-    "north-vietnam": "Gay Group Tours in North Vietnam | Out in Asia",
-    "south-vietnam": "Gay Group Tours in South Vietnam | Out in Asia",
-  };
-
-  const seoDescriptions: Record<string, string> = {
-    bali: "Discover Bali on a small-group gay tour with Out in Asia. Explore Ubud, temples, rice terraces and beaches with expert local guides.",
-    thailand: "Join a small-group gay tour in Thailand with Out in Asia. Discover Bangkok, Chiang Mai and tropical islands with expert local guides.",
-    "north-vietnam": "Explore North Vietnam on a small-group gay tour with Out in Asia. Discover Hanoi, Ha Long Bay, Sapa and stunning mountain landscapes.",
-    "south-vietnam": "Discover South Vietnam on a small-group gay tour with Out in Asia. Explore Ho Chi Minh City, the Mekong Delta and Phu Quoc.",
-  };
-
-  return {
-    title: seoTitles[slug] ?? `${trip.title} | Out in Asia`,
-    description: seoDescriptions[slug] ?? trip.description,
-  };
+  return pageMetadata({
+    title: tripSeo[slug]?.title ?? `${trip.title} | Out in Asia`,
+    description: tripDescription(trip),
+    path: `/trips/${slug}`,
+    image: `/og/${slug}.jpg`,
+  });
 }
 
 
@@ -202,6 +218,31 @@ export default async function TripPage({ params }: { params: Promise<{ slug: str
 
   return (
     <>
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "TouristTrip",
+          name: `${trip.title} Gay Group Tour`,
+          description: tripDescription(trip),
+          url: `${SITE_URL}/trips/${slug}`,
+          image: `${SITE_URL}/og/${slug}.jpg`,
+          touristType: "LGBTQ+ travellers",
+          provider: { "@id": `${SITE_URL}/#organization` },
+          offers: {
+            "@type": "Offer",
+            price: trip.price.shared.replace(/[^0-9]/g, ""),
+            priceCurrency: "EUR",
+            url: `${SITE_URL}/trips/${slug}`,
+          },
+        }}
+      />
+      <JsonLd
+        data={breadcrumbJsonLd([
+          { name: "Home", path: "" },
+          { name: "Group Trips", path: "/trips" },
+          { name: trip.title, path: `/trips/${slug}` },
+        ])}
+      />
       <Header />
       <main className="overflow-x-hidden">
 

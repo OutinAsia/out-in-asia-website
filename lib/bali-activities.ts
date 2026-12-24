@@ -9,6 +9,9 @@ export interface BaliActivity {
   listingTitle?: string
   /** Detail-page hero image (falls back to images[0].src if omitted) */
   heroImage?: string
+  /** Search-result title and description */
+  seoTitle: string
+  seoDescription: string
   subtitle: string
   description: string
   program: string[]
@@ -27,6 +30,9 @@ export interface BaliActivity {
 export const baliActivities: BaliActivity[] = [
   {
     slug: "north-ubud-day-trip",
+    seoTitle: "North Ubud Private Day Tour in Bali | Out in Asia",
+    seoDescription:
+      "Private gay-friendly day tour from Ubud: Tibumana Waterfall, Gunung Kawi Sebatu temple, coffee tasting and Tegalalang rice terraces.",
     category: ["Nature", "Culture", "Gastronomy"],
     titleLine1: "North Ubud",
     titleLine2: "Day",
@@ -62,6 +68,9 @@ export const baliActivities: BaliActivity[] = [
   },
   {
     slug: "private-purification-ceremony",
+    seoTitle: "Balinese Purification Ceremony in Ubud | Out in Asia",
+    seoDescription:
+      "Join a private purification ceremony with a Balinese healer in Ubud: personal reading, sacred mantras, flower bath and blessings.",
     category: ["Spiritual"],
     titleLine1: "Purification",
     titleLine1Accent: "Ceremony",
@@ -95,6 +104,9 @@ export const baliActivities: BaliActivity[] = [
   },
   {
     slug: "nusa-penida-dream-day-trip",
+    seoTitle: "Nusa Penida Private Day Trip from Bali | Out in Asia",
+    seoDescription:
+      "Private day trip from Bali to Nusa Penida by speedboat: Kelingking Beach, Broken Beach, Angel Billabong and Crystal Bay.",
     category: ["Nature"],
     titleLine1: "Nusa",
     titleLine1Accent: "Penida",
@@ -129,6 +141,9 @@ export const baliActivities: BaliActivity[] = [
   },
   {
     slug: "elephant-park",
+    seoTitle: "Elephant Park Day Experience in Ubud, Bali | Out in Asia",
+    seoDescription:
+      "Meet elephants near Ubud: prepare their food, walk with them and bathe them, with hotel pick-up and buffet lunch included.",
     category: ["Nature"],
     titleLine1: "Elephant",
     titleLine1Accent: "Park",
